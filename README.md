@@ -79,6 +79,10 @@ JSON containing:
 - **`volumeRanges`** - Target ranges per muscle group
 - **`exerciseLookup`** - Full exercise details keyed by ID
 
+## Architecture
+
+[![GeneticFit Architecture](docs/architecture.excalidraw)](docs/architecture.excalidraw)
+
 ## GA Architecture
 
 ### Adaptive Parameters
@@ -139,6 +143,8 @@ Plan → Sessions[] → Exercises[] → { exerciseId, sets, reps, rpe, restSecon
 ```
 ├── README.md
 ├── SKILL.md                    # Claude Code skill definition
+├── docs/
+│   └── architecture.excalidraw    # Architecture diagram (renders on GitHub)
 ├── scripts/
 │   └── ga-runner.mjs           # Self-contained GA engine (Node.js)
 └── workflows/
